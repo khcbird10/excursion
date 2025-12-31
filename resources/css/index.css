@@ -1,0 +1,71 @@
+.hero-heading {
+  background-image: url("../images/pattern.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  font-family: Helvetica;
+  font-size: 100px;
+  font-weight: bold;
+  color: khaki;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 5px 5px;
+  margin: 0;
+}
+
+.section-heading {
+  background-color: mediumspringgreen;
+  color: white;
+
+  font-family: Helvetica;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+h3 {
+    font-family: Helvetica;
+    font-weight: bold;
+}
+
+p {
+    font-family: Helvetica;
+    color: black;
+}
+
+.price {
+    font-family: Helvetica;
+    font-weight: bold;
+    color: blue 
+}
+
+.frames-heading {
+background-color: lightcoral;
+font-family: Helvetica;
+font-size: 32px;
+font-weight: bold;
+color: white;
+}
+
+.price-frames {
+    font-family: Helvetica;
+    font-weight: bold;
+    color: blue 
+}
+
+.paint-heading {
+background-color: skyblue;
+font-family: Helvetica;
+font-size: 32px;
+font-weight: bold;
+color: white;
+}
+
+.price-paint {
+    font-family: Helvetica;
+    font-weight: bold;
+    color: blue 
+}
